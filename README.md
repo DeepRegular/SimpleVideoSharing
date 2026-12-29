@@ -70,7 +70,7 @@ sudo apt install apache2 libapache2-mod-php php-gd php-intl
 
 ## 設置
 
-1. ファイル一式を Web サーバーの公開フォルダに置きます。
+1. [Releases](https://github.com/DeepRegular/SimpleVideoSharing/releases/latest) から Source code (zip) をダウンロードし、中身を Web サーバーの公開フォルダに置きます。
 2. `Videos` フォルダに動画を入れます。
 3. ブラウザで開きます。
 

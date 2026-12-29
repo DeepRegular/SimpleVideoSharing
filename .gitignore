@@ -1,0 +1,6 @@
+# 設置先ごとの設定
+/config.php
+
+# 動画とサムネイル
+/Videos/*
+!/Videos/.gitkeep

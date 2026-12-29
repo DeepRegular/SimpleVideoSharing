@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{{PageTitle}}</title>
+    <meta name="description" content="{{PageTitle}}">
+    <meta property="og:title" content="{{PageTitle}}">
+    <meta property="og:type" content="video.other">
+    <meta property="og:image" content="{{ThumbnailURL}}">
+
+    <link rel="stylesheet" href="template/common.css">
+
+    <!-- Plyr CSS -->
+    <link rel="stylesheet" href="assets/plyr/plyr.css" />
+</head>
+
+<body class="watch-page">
+
+<header class="site-header">
+    <nav class="global-nav" aria-label="グローバルメニュー">
+        <ul class="nav-list">
+            <li class="nav-item">
+                <a href="./" class="nav-link">Home</a>
+            </li>
+            {{menu}}
+        </ul>
+    </nav>
+</header>
+
+<nav class="breadcrumbs-wrap" aria-label="パンくずリスト">
+    <ol class="breadcrumbs-list">
+        <li class="breadcrumbs-item">
+            <a href="./">Home</a>
+        </li>
+        {{Breadcrumbs}}
+    </ol>
+</nav>
+
+<main class="watch-main">
+    <section class="player-wrap">
+
+        <video
+            id="player"
+            class="video-player"
+            controls
+            playsinline
+            preload="metadata"
+            poster="{{ThumbnailURL}}"
+        >
+            <source src="{{MovieURL}}" type="{{MimeType}}">
+            お使いのブラウザは動画再生に対応していません。
+        </video>
+
+    </section>
+</main>
+
+<nav class="subnav-wrap" aria-label="前後エピソードナビ">
+    <ul class="subnav-list">
+        {{SubNav}}
+    </ul>
+</nav>
+
+<!-- Plyr JS -->
+<script src="assets/plyr/plyr.min.js"></script>
+
+<!-- 外部化したプレイヤー初期化 -->
+<script src="assets/player.js"></script>
+
+</body>
+</html>
